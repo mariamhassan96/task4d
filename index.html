@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fetch API Mastery - CRUD</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1> Posts Manager</h1>
+
+ 
+    <form id="postForm">
+      <input type="text" id="title" placeholder="Post Title" required />
+      <textarea id="body" placeholder="Post Body" required></textarea>
+      <button type="submit"> Add Post</button>
+    </form>
+
+    <p id="loading" class="hidden">⏳ جاري المعالجة...</p>
+
+   
+    <div id="posts"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
